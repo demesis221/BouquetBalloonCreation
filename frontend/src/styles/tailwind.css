@@ -1,0 +1,23 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+@theme {
+  /* Premium Palette Colors */
+  --color-forest-ink: #0E1808;
+  --color-charcoal-olive: #35372D;
+  --color-slate-olive: #4E5447;
+  --color-sage-grey: #6F705D;
+  --color-warm-khaki: #928C77;
+  --color-taupe: #ABA191;
+  --color-beige-stone: #BBB1A5;
+  --color-light-stone: #D0CFC9;
+  --color-cream: #E9EAE9;
+  --color-pure-white: #FFFFFE;
+  --color-gold-accent: #D2A569;
+  --color-gold-warm: #AD8952;
+  
+  /* Premium transitions - cinematic easing */
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
